@@ -1,40 +1,36 @@
-Hans Zon - 164417
+PiKVM
+PiKVM V4 Mini
 
-l
-e
-k
-ik
-w
-t
-n
-O
-p
-r
-Ontwe
+Small, cost-effective, and powerful!
+Power consumption in idle mode: just 2.67 Watts!
+Transfer your mouse and keyboard actions
+Access to all conﬁguration settings like UEFI/BIOS
+Capture video signal up to 1920x1200@60 Hz
+Take full control of a remote PC’s power
 
-Ontdek
+PiKVM V4 Plus
 
-nl.mouser.com
-12S
+The most feature-rich edition
+More connectivity
+Extra storage via internal USB 3.0
+Upgraded powering options
+More physical security features
 
-654-CL90555DT324
+Extra HDMI output
 
-673-100B-1003XT
+Advanced cooling solution
 
-340103211B
+A cost-effective solution for data-centers,
+IT departments or remote machines!
+Availableatatthe
+themain
+mainRaspberry
+Raspberry Pi resellers
+Available
+resellers
 
-654-10-504637-008
-
-A17251-09
-
-11350
-
-CB5347-000
-
-Bestel - met - vertrouwen
-
-120 november/december 2026 www.elektormagazine.nl
-
-RSPST070856
+Manage your
+servers or PCs
+remotely!
 
 
